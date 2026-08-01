@@ -1,0 +1,6 @@
+{
+  "name": "NazmVerse",
+  "description": "The Ultimate Digital Library for Poets, Authors & Readers by Chirag Jangid. Experience 3D books, poetry, blogs, AI writing assistance, and creator monetization.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
